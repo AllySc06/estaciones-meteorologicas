@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Estaciones Meteorológicas</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <h1>🌤️ Registrar Estación</h1>
+
+    <div class="formulario">
+        <form action="procesarEstacion.jsp" method="post">
+            <p>Nombre de la estación: <input type="text" name="nombre" required></p>
+            <p>Ciudad: <input type="text" name="ciudad" required></p>
+            <p>Temperatura (°C): <input type="number" step="0.1" name="temperatura" required></p>
+            <p><input type="submit" value="Guardar Estación"></p>
+        </form>
+    </div>
+
+   <p><a href="procesarEstacion.jsp">Ver estaciones registradas y estadísticas</a></p>
+
+</body>
+</html>
